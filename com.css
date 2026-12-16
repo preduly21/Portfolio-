@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Pretendard', sans-serif;
+  color: #191F28;
+  background-color: #F7F8FA;
+  line-height: 1.6;
+}
+
+ul, li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border: none;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 48px;
+  box-sizing: border-box;
+}
+
+/* 헤더 공통 */
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 72px;
+  z-index: 100;
+}
+
+#header .container {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#header .logo a {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#header .menu {
+  display: flex;
+  gap: 36px;
+}
+
+#header .menu a {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* 메인 페이지 헤더 (다크) */
+#header.dark {
+  background-color: rgba(10, 12, 16, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#header.dark .logo a {
+  color: #FFFFFF;
+}
+
+#header.dark .menu a {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+#header.dark .menu a:hover {
+  color: #FFFFFF;
+}
+
+#header.dark .menu a.active {
+  color: #FFFFFF;
+}
+
+/* 그래픽 디자인 페이지 헤더 (라이트) */
+#header.light {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E5E8EB;
+}
+
+#header.light .logo a {
+  color: #191F28;
+}
+
+#header.light .menu a {
+  color: #5C6675;
+}
+
+#header.light .menu a:hover {
+  color: #191F28;
+}
+
+#header.light .menu a.active {
+  color: #334155;
+  font-weight: 700;
+}
+
+/* 푸터 공통 */
+footer {
+  background-color: #0E1013;
+  color: #8B95A5;
+  padding: 64px 0;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 36px;
+  border-bottom: 1px solid #1E232B;
+}
+
+.footer-top .thanks {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.footer-top .contact-txt {
+  font-size: 14px;
+}
+
+.footer-menu {
+  display: flex;
+  gap: 28px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer-menu a:hover {
+  color: #FFFFFF;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  font-size: 13px;
+}
+
+/* 오른쪽 하단 고정 TOP 버튼 */
+.top-btn {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  padding: 10px 16px;
+  background-color: #1E242D;
+  color: #FFFFFF;
+  border: 1px solid #3A4352;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 90;
+  box-sizing: border-box;
+  transition: background-color 0.25s ease;
+}
+
+.top-btn:hover {
+  background-color: #334155;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  #header .menu {
+    display: none;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .top-btn {
+    right: 20px;
+    bottom: 20px;
+  }
+}

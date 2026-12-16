@@ -1,0 +1,511 @@
+/* 메인 히어로 */
+.main-visual {
+  width: 100%;
+  height: 100vh;
+  background: #0A0C10 url('index_img/메인.png') no-repeat center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #FFFFFF;
+  padding-top: 72px;
+  box-sizing: border-box;
+}
+
+.main-visual .sub-txt {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 14px;
+}
+
+.main-visual h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 96px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.06em;
+  margin-bottom: 36px;
+}
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 176px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background-color: rgba(15, 23, 42, 0.55);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.hero-btn:hover {
+  background-color: #FFFFFF;
+  color: #0F172A;
+  border-color: #FFFFFF;
+}
+
+/* 01. ABOUT ME */
+.about-sec {
+  padding: 128px 0;
+  background-color: #F7F8FA;
+}
+
+.about-sec .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.about-left {
+  width: 520px;
+}
+
+.about-left .sec-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 28px;
+}
+
+.about-left .intro-bold {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 18px;
+}
+
+.about-left .intro-txt {
+  font-size: 15px;
+  color: #242424;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.profile-info {
+  border-top: 1px solid #D8DEE6;
+  padding-top: 24px;
+}
+
+.profile-info li {
+  display: flex;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.profile-info li strong {
+  width: 90px;
+  color: #191F28;
+  font-weight: 700;
+}
+
+.profile-info li span {
+  color: #5C6675;
+}
+
+.about-right {
+  width: 680px;
+}
+
+.box1 {
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+}
+
+.box2 {
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+}
+
+.box3 {
+  padding-bottom: 10px;
+}
+
+.about-right h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #CBD5E1;
+}
+
+.about-right h3 span {
+  color: #475569;
+  margin-right: 8px;
+}
+
+.about-right ul li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #191F28;
+}
+
+.about-right ul li em {
+  font-style: normal;
+  font-size: 13px;
+  color: #64748B;
+  margin-left: 8px;
+}
+
+.about-right ul li p {
+  font-size: 13px;
+  color: #5C6675;
+  margin-top: 2px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-list span {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  background-color: #E2E8F0;
+  border-radius: 6px;
+  color: #334155;
+}
+
+/* 웹 프로젝트 상단 타이틀 */
+.web-title {
+  background-color: #FFFFFF;
+  padding-top: 104px;
+  text-align: center;
+}
+
+.web-title h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.web-title p {
+  font-size: 15px;
+  color: #5C6675;
+  margin-top: 8px;
+}
+
+/* 프로젝트 섹션 */
+.project-sec {
+  padding: 96px 0;
+}
+
+.project-sec.bg-white {
+  background-color: #FFFFFF;
+}
+
+.project-sec.bg-gray {
+  background-color: #F7F8FA;
+}
+
+.project-sec .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mockup-box {
+  width: 680px;
+}
+
+.info-box {
+  width: 520px;
+}
+
+.info-box h3 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.info-box .meta {
+  font-size: 14px;
+  color: #5C6675;
+  margin-bottom: 18px;
+}
+
+.info-box .meta .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: #475569;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.info-box .desc {
+  font-size: 15px;
+  color: #5C6675;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.sub-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.contrib-area {
+  margin-bottom: 24px;
+}
+
+.bar-wrap {
+  margin-bottom: 12px;
+}
+
+.bar-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.bar-top strong {
+  color: #334155;
+}
+
+.bar-bg {
+  width: 100%;
+  height: 6px;
+  background-color: #E2E8F0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background-color: #475569;
+  border-radius: 10px;
+}
+
+.tool-area {
+  margin-bottom: 30px;
+}
+
+.tool-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tool-list span {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 12px;
+  background-color: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  color: #334155;
+}
+
+.btn-area {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px 0 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+}
+
+.btn-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.btn-figma {
+  background-color: #FFFFFF;
+  color: #191F28;
+  border: 1px solid #CBD5E1;
+}
+
+.btn-figma:hover {
+  background-color: #F1F5F9;
+  border-color: #64748B;
+}
+
+.btn-site {
+  background-color: #FFFFFF;
+  color: #191F28;
+  border: 1px solid #CBD5E1;
+}
+
+.btn-site:hover {
+  background-color: #F1F5F9;
+  border-color: #64748B;
+}
+
+/* 05. 그래픽 디자인 유도 섹션 (Swiper 슬라이드) */
+.graphic-sec {
+  padding: 112px 0;
+  background-color: #121418;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.graphic-sec h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.graphic-sec .sec-sub {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 44px;
+}
+
+.graphic-swiper {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 42px;
+  margin-bottom: 24px;
+}
+
+.graphic-swiper .swiper-slide {
+  height: auto;
+  box-sizing: border-box;
+}
+
+.g-card {
+  display: block;
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.g-card .thumb {
+  width: 100%;
+  height: 280px;
+  background-color: #E5E8EB;
+}
+
+.g-card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.g-card .txt {
+  padding: 16px 18px;
+}
+
+.g-card .txt h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #191F28;
+  margin-bottom: 4px;
+}
+
+.g-card .txt span {
+  font-size: 12px;
+  color: #5C6675;
+}
+
+.graphic-swiper .swiper-pagination {
+  bottom: 0;
+}
+
+.graphic-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 0.35);
+  opacity: 1;
+}
+
+.graphic-swiper .swiper-pagination-bullet-active {
+  background-color: #FFFFFF;
+}
+
+.btn-all {
+  display: inline-block;
+  height: 48px;
+  line-height: 48px;
+  padding: 0 28px;
+  background-color: #334155;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.25s ease;
+}
+
+.btn-all:hover {
+  background-color: #475569;
+}
+
+@media (max-width: 1200px) {
+  .about-sec .container {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .project-sec .container {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .about-left {
+    width: 100%;
+  }
+
+  .about-right {
+    width: 100%;
+  }
+
+  .mockup-box {
+    width: 100%;
+  }
+
+  .info-box {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-visual h2 {
+    font-size: 52px;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    align-items: center;
+  }
+}
